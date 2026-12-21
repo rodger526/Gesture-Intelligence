@@ -1,0 +1,9 @@
+services:
+  aura:
+    build: .
+    container_name: aura-gesture-intelligence
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+    environment:
+      - PYTHONUNBUFFERED=1

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090d18">
+  <title>AURA — Gesture Intelligence</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<div class="shell">
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">A</span><span>AURA<small>GESTURE INTELLIGENCE</small></span></a>
+    <div class="top-status"><span class="pulse"></span><span id="connection">SISTEMA EN ESPERA</span><span class="version">v1.0.0</span></div>
+  </header>
+  <main>
+    <section class="intro">
+      <div><p class="eyebrow">INTERACCIÓN NATURAL · PRIVACIDAD LOCAL</p><h1>Tu espacio.<br><em>Tus gestos.</em></h1><p class="lede">Una nueva forma de interactuar con tu entorno digital. Sin mandos, sin contacto y sin enviar vídeo a la nube.</p></div>
+      <div class="intro-chip"><span class="chip-icon">✳</span><span><b>Procesamiento local</b><small>El vídeo no se almacena</small></span></div>
+    </section>
+    <section class="workspace">
+      <div class="camera-panel panel">
+        <div class="panel-head"><div><span class="live-dot"></span><b>ENTRADA VISUAL</b></div><span class="micro" id="camera-state">CÁMARA DESCONECTADA</span></div>
+        <div class="camera-stage" id="stage">
+          <video id="video" autoplay playsinline muted></video><canvas id="overlay"></canvas>
+          <div class="camera-placeholder" id="placeholder"><div class="camera-glyph">⌁</div><b>La cámara está en reposo</b><span>Activa la cámara para comenzar la experiencia</span></div>
+          <div class="stage-corner corner-tl"></div><div class="stage-corner corner-br"></div>
+          <div class="tracking-tag" id="tracking-tag">● SIN SEGUIMIENTO</div>
+        </div>
+        <div class="camera-actions"><button class="primary" id="start">Activar cámara <span>↗</span></button><button class="secondary" id="stop" disabled>Detener</button><span class="privacy-note">◈ Solo procesamiento en esta instancia</span></div>
+      </div>
+      <aside class="insights">
+        <div class="panel gesture-panel"><div class="panel-head"><b>GESTO ACTUAL</b><span class="tiny-icon">✳</span></div><div class="gesture-symbol" id="gesture-symbol">◎</div><h2 id="gesture">Esperando gesto</h2><p id="detail">Activa la cámara y muestra tu mano.</p><div class="confidence-line"><span>SEÑAL DE VISIÓN</span><span id="signal">—</span></div><div class="meter"><i id="meter"></i></div></div>
+        <div class="panel metrics"><div class="panel-head"><b>TELEMETRÍA</b><span class="micro">TIEMPO REAL</span></div><div class="metric-grid"><div><strong id="fps">—</strong><span>FPS servidor</span></div><div><strong id="latency">—</strong><span>Latencia ms</span></div></div></div>
+        <div class="panel event-panel"><div class="panel-head"><b>ACTIVIDAD RECIENTE</b><span class="micro">SESIÓN ACTUAL</span></div><ul id="events"><li class="empty">Todavía no hay eventos.</li></ul></div>
+      </aside>
+    </section>
+    <section class="gesture-guide"><div class="guide-heading"><div><p class="eyebrow">VOCABULARIO AURA</p><h3>Un gesto, una intención.</h3></div><span class="micro">GESTOS DISPONIBLES</span></div>
+      <div class="guide-grid">
+        <div class="guide-card"><span>✋</span><b>Palma abierta</b><small>Presencia / activar</small></div>
+        <div class="guide-card"><span>✊</span><b>Puño</b><small>Pausa / detener</small></div>
+        <div class="guide-card"><span>✌</span><b>Victoria</b><small>Cambiar de modo</small></div>
+        <div class="guide-card"><span>👌</span><b>Pinza</b><small>Seleccionar</small></div>
+        <div class="guide-card"><span>☝</span><b>Índice</b><small>Apuntar / explorar</small></div>
+        <div class="guide-card"><span>↔</span><b>Deslizamiento</b><small>Navegación espacial</small></div>
+      </div>
+    </section>
+  </main>
+  <footer><span>AURA © 2026</span><span>DISEÑADO PARA INTERACCIÓN HUMANO–COMPUTADORA</span><span>OPEN SOURCE · MIT</span></footer>
+</div>
+<script src="/static/app.js"></script>
+</body></html>
